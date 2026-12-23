@@ -1,0 +1,8 @@
+{
+  "WalletApp.API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API",
+  "WalletApp.Domain.DataContracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts",
+  "WalletApp.Domain.Entities, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities",
+  "WalletApp.Domain.ServiceContracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts",
+  "WalletApp.Domain.Services, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services",
+  "WalletApp.EFCore.Sqlite, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite"
+}

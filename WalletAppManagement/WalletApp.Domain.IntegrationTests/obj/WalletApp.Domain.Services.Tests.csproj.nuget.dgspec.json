@@ -1,0 +1,560 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.IntegrationTests\\WalletApp.Domain.Services.Tests.csproj": {}
+  },
+  "projects": {
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API\\WalletApp.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API\\WalletApp.API.csproj",
+        "projectName": "WalletApp.API",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API\\WalletApp.API.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[9.0.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj",
+        "projectName": "WalletApp.Domain.DataContracts",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj",
+        "projectName": "WalletApp.Domain.Entities",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.IntegrationTests\\WalletApp.Domain.Services.Tests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.IntegrationTests\\WalletApp.Domain.Services.Tests.csproj",
+        "projectName": "WalletApp.Domain.Services.Tests",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.IntegrationTests\\WalletApp.Domain.Services.Tests.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.IntegrationTests\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API\\WalletApp.API.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.API\\WalletApp.API.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "FluentAssertions": {
+              "target": "Package",
+              "version": "[6.12.2, )"
+            },
+            "MOQ": {
+              "target": "Package",
+              "version": "[4.20.72, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Testing": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[17.12.0, )"
+            },
+            "coverlet.collector": {
+              "target": "Package",
+              "version": "[6.0.2, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.2, )"
+            },
+            "xunit.runner.visualstudio": {
+              "target": "Package",
+              "version": "[2.8.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj",
+        "projectName": "WalletApp.Domain.ServiceContracts",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj",
+        "projectName": "WalletApp.Domain.Services",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\WalletApp.Domain.Services.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Services\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.ServiceContracts\\WalletApp.Domain.ServiceContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj",
+        "projectName": "WalletApp.EFCore.Sqlite",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\WalletApp.EFCore.Sqlite.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.EFCore.Sqlite\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.DataContracts\\WalletApp.Domain.DataContracts.csproj"
+              },
+              "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj": {
+                "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Domain.Entities\\WalletApp.Domain.Entities.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[9.0.10, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.10, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

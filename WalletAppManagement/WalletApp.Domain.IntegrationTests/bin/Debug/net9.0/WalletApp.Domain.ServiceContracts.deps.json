@@ -1,0 +1,55 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "WalletApp.Domain.ServiceContracts/1.0.0": {
+        "dependencies": {
+          "WalletApp.Domain.DataContracts": "1.0.0"
+        },
+        "runtime": {
+          "WalletApp.Domain.ServiceContracts.dll": {}
+        }
+      },
+      "WalletApp.Domain.DataContracts/1.0.0": {
+        "dependencies": {
+          "WalletApp.Domain.Entities": "1.0.0"
+        },
+        "runtime": {
+          "WalletApp.Domain.DataContracts.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "WalletApp.Domain.Entities/1.0.0": {
+        "runtime": {
+          "WalletApp.Domain.Entities.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WalletApp.Domain.ServiceContracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WalletApp.Domain.DataContracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "WalletApp.Domain.Entities/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

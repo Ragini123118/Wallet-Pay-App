@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\WalletApp.Domain.DataContracts\WalletApp.Domain.DataContracts.csproj" />
+    <ProjectReference Include="..\WalletApp.Domain.ServiceContracts\WalletApp.Domain.ServiceContracts.csproj" />
+    <ProjectReference Include="..\WalletApp.EFCore.Sqlite\WalletApp.EFCore.Sqlite.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>

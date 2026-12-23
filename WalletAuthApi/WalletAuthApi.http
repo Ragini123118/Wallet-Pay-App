@@ -1,0 +1,6 @@
+@WalletAuthApi_HostAddress = http://localhost:5216
+
+GET {{WalletAuthApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

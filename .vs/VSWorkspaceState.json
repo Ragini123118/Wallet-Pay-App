@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\WalletAppManagement",
+    "\\walletappui",
+    "\\WalletAuthApi",
+    "\\WalletAuthApi\\Controllers"
+  ],
+  "PreviewInSolutionExplorer": false
+}

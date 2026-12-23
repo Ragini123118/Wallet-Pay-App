@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="9.0.10" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.10" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.10">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\WalletApp.Domain.ServiceContracts\WalletApp.Domain.ServiceContracts.csproj" />
+    <ProjectReference Include="..\WalletApp.Domain.Services\WalletApp.Domain.Services.csproj" />
+    <ProjectReference Include="..\WalletApp.EFCore.Sqlite\WalletApp.EFCore.Sqlite.csproj" />
+    <ProjectReference Include="..\WalletApp.Domain.DataContracts\WalletApp.Domain.DataContracts.csproj" />
+    <ProjectReference Include="..\WalletApp.Domain.Entities\WalletApp.Domain.Entities.csproj" />
+  </ItemGroup>
+
+</Project>

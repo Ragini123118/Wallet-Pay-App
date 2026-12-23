@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Common\\WalletApp.Common.csproj": {}
+  },
+  "projects": {
+    "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Common\\WalletApp.Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Common\\WalletApp.Common.csproj",
+        "projectName": "WalletApp.Common",
+        "projectPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Common\\WalletApp.Common.csproj",
+        "packagesPath": "C:\\Users\\PR20655162\\.nuget\\packages\\",
+        "outputPath": "C:\\Prakash\\Demo\\Wallet-App\\WalletAppManagement\\WalletApp.Common\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\PR20655162\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.111/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
